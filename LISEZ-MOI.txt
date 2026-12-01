@@ -1,0 +1,17 @@
+CHASSEUR DE GPU — COMPILATION APK
+
+Le projet ne contient pas encore d'APK compilé. Le workflow GitHub Actions fourni
+permet de compiler automatiquement l'application dans le cloud.
+
+Étapes :
+1. Créez un dépôt GitHub et importez tous les fichiers de ce dossier (y compris .github).
+2. Ouvrez l'onglet Actions du dépôt.
+3. Sélectionnez « Construire APK Android » puis « Run workflow » si le workflow ne s'est
+   pas lancé automatiquement après l'envoi des fichiers.
+4. Une fois l'exécution terminée, ouvrez-la et téléchargez l'artefact
+   « Chasseur-de-GPU-APK ».
+5. Décompressez l'artefact sur le téléphone et ouvrez app-debug.apk pour l'installer.
+
+Il s'agit d'un APK debug non signé pour publication sur le Play Store.
+La recherche de prix utilise du scraping HTML : certains sites peuvent bloquer les
+requêtes ou modifier leur page, donc les résultats ne sont pas garantis exhaustifs.
